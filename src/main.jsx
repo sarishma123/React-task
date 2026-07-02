@@ -9,6 +9,7 @@ import ClickTracker from './areaclick'
 import PasswordToggle from './passvisibiltytoggel'
 import QuoteGenerator from './newquotebutton'
 import TrafficLight from './trafficlight'
+import ColorPicker from './day6handson/changebgcolor'
 
 
 createRoot(document.getElementById('root')).render(
@@ -17,6 +18,7 @@ createRoot(document.getElementById('root')).render(
     <ToggleButton/>
     <TextInputApp/>
     <ThemeSwitcher/>
+    <ColorPicker/>
     <ToggleImage/>
     <ClickTracker/>
     <PasswordToggle/>
