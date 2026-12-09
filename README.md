@@ -2,7 +2,7 @@
 
 A day-by-day collection of React practice projects, built with [Vite](https://vitejs.dev/) as part of learning React fundamentals.
 
-## 📁 Project Structure
+## 📁Project Structure
 
 ```
 ├── day1task/        # Day 1 practice tasks
