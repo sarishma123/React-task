@@ -37,7 +37,7 @@ This repository tracks daily progress while learning React — starting from bas
 - JavaScript (JSX)
 - ESLint
 
-## 🚀 Getting Started
+## 🚀Getting Started
 
 1. Clone the repository.
 2. Install dependencies:
