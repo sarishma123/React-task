@@ -19,7 +19,7 @@ A day-by-day collection of React practice projects, built with [Vite](https://vi
 └── package-lock.json   # Locked dependency versions
 ```
 
-## 🎯 Purpose
+## 🎯Purpose
 
 This repository tracks daily progress while learning React — starting from basic tasks (`day1task`–`day3task`) and moving into a full hands-on build (`day6handson`).
 
